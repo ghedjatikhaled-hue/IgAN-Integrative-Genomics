@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the accompanying research article when published."
+title: "IgAN Integrative Genomics: Reproducibility materials"
+type: software
+authors:
+  - family-names: GHEDJATI
+    given-names: Khaled
+repository-code: "https://github.com/ghedjatikhaled-hue/IgAN-Integrative-Genomics"
+license: MIT

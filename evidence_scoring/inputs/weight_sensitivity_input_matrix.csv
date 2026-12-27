@@ -1,0 +1,7 @@
+candidate_gene,bulk_score_0_2,cell_localization_score_0_1,single_cell_pseudobulk_score_0_1,external_severity_context_score_0_1,published_genetics_qtl_score_0_2,secondary_kidney_coloc_score_0_1
+CFH,2.0,0.5,0.0,1.0,1.833333,0.0
+ITGAX,2.0,1.0,0.0,0.0,2.0,0.0
+LYN,2.0,1.0,0.0,0.0,0.8,0.0
+TNFSF15,2.0,0.5,0.0,0.0,1.266667,0.0
+ETS1,1.0,1.0,0.0,0.5,0.666667,0.0
+CARD9,0.0,0.5,0.0,0.0,2.0,0.0

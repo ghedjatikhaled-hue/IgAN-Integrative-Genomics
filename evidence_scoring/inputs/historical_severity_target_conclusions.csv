@@ -1,0 +1,8 @@
+gene_symbol,both_method_testable_cell_classes,same_direction_both_methods,nominal_both_methods,matches_frozen_direction,genomewide_significant_both_methods,stage11A5_conclusion,rationale
+CARD9,0,0,0,0,0,NOT_ROBUSTLY_TESTABLE,Low sparse expression caused failure of edgeR filtering in every primary cell class; no reliable severity-associated result.
+CFH,4,3,3,3,0,PARTIAL_SUPPORT,"Positive concordant effects in collecting-injured epithelial, pericyte/stromal and thick ascending limb; pericyte/stromal CFH passed edgeR genome-wide FDR but not DESeq2 genome-wide adjustment."
+ETS1,8,8,2,2,1,ROBUST_SEVERITY_ASSOCIATED_REVERSAL,"Strong reduction in endothelial cells by both methods, significant after genome-wide adjustment in both; direction is opposite to the frozen IgAN-versus-control direction. A weaker concordant reduction also occurred in pericyte/stromal cells."
+ITGAX,0,0,0,0,0,NOT_ROBUSTLY_TESTABLE,Low sparse expression caused failure of edgeR filtering in every primary cell class; DESeq2-only estimates were imprecise.
+LYN,7,6,0,3,0,INCONCLUSIVE_MIXED,"Methods usually agreed within a cell class, but directions differed across cell classes and no both-method nominal result was observed."
+TNFRSF25,3,2,0,0,0,INCONCLUSIVE_DIRECTIONALLY_INCONSISTENT,No nominal both-method result; tested classes did not reproduce the frozen direction consistently.
+TNFSF15,3,3,0,3,0,INCONCLUSIVE_CELL_CONTEXT_DEPENDENT,Both-method testing was possible in only three cell classes; all three showed small positive concordant effects but none was nominally significant. DESeq2-only negative effects in pericyte/stromal and collecting principal were not testable by edgeR.

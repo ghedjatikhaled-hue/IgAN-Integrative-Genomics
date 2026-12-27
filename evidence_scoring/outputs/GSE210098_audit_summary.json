@@ -1,0 +1,11 @@
+{
+  "n_progressor": 8,
+  "n_non_progressor": 9,
+  "DESeq2_tested_rows": 20887,
+  "edgeR_tested_rows": 16590,
+  "common_rows": 16590,
+  "DESeq2_FDR05": 95,
+  "edgeR_FDR05": 0,
+  "both_strict_FDR05": 0,
+  "spearman_lfc": 0.9890465353641446
+}

@@ -1,0 +1,37 @@
+gene,domain,maximum,score_contribution,evidence_basis,status,source
+CFH,grouped_renal_expression,2,1.6666666666666665,"B=2.0; E=0.5; 2/3 discovery + 1/3 supplemental, group capped at 2",STRONG_FOUR_TEST_SAME_DIRECTION; MATCHING_DIRECTION_FULL_FDR_ADJUSTED_INCONCLUSIVE,Discovery formal FDRs and supplemental GSE93798; GSE116626 zero contribution
+CFH,cell_localization,1,0.5,detection=0.2857142857; cell=Mesangial/stromal,AVAILABLE_DESCRIPTIVE,GSE127136 frozen cell-context mapping
+CFH,donor_pseudobulk,1,0.0,DESeq2_FDR=nan; edgeR_FDR=nan,UNTESTED_OR_FDR_UNAVAILABLE,GSE127136 archived donor pseudobulk
+CFH,pooled_severity_context,1,0.5,nominal both=2; both FDR same=0; both FDR reversal=0,PARTIAL_SAME_DIRECTION_SEVERITY,GSE286911 p/FDR test-level re-tabulation
+CFH,published_genetics_QTL,2,1.8333333333333333,historical genetics=4.0; QTL=1.5,AVAILABLE_PRIOR_NOT_NEW_VALIDATION,Frozen Stage6/11C literature review
+CFH,proxy_colocalization_excluded,0,0.0,phenotype unsuitable for IgAN-specific inference,EXCLUDED_NOT_NEGATIVE,GCST90018866 phenotype audit
+ITGAX,grouped_renal_expression,2,1.6666666666666665,"B=2.0; E=0.5; 2/3 discovery + 1/3 supplemental, group capped at 2",STRONG_FOUR_TEST_SAME_DIRECTION; MATCHING_DIRECTION_FULL_FDR_ADJUSTED_INCONCLUSIVE,Discovery formal FDRs and supplemental GSE93798; GSE116626 zero contribution
+ITGAX,cell_localization,1,1.0,detection=0.8240343348; cell=Myeloid,AVAILABLE_DESCRIPTIVE,GSE127136 frozen cell-context mapping
+ITGAX,donor_pseudobulk,1,0.0,DESeq2_FDR=0.8178604949; edgeR_FDR=0.7461899644,TESTED_NO_FORMAL_FDR_SUPPORT,GSE127136 archived donor pseudobulk
+ITGAX,pooled_severity_context,1,0.0,nominal both=0; both FDR same=0; both FDR reversal=0,NOT_ROBUSTLY_TESTABLE,GSE286911 p/FDR test-level re-tabulation
+ITGAX,published_genetics_QTL,2,2.0,historical genetics=4.0; QTL=2.0,AVAILABLE_PRIOR_NOT_NEW_VALIDATION,Frozen Stage6/11C literature review
+ITGAX,proxy_colocalization_excluded,0,0.0,phenotype unsuitable for IgAN-specific inference,EXCLUDED_NOT_NEGATIVE,GCST90018866 phenotype audit
+LYN,grouped_renal_expression,2,2.0,"B=2.0; E=1.0; 2/3 discovery + 1/3 supplemental, group capped at 2",STRONG_FOUR_TEST_SAME_DIRECTION; MATCHING_DIRECTION_FDR_ROBUST,Discovery formal FDRs and supplemental GSE93798; GSE116626 zero contribution
+LYN,cell_localization,1,1.0,detection=0.7467811159; cell=Myeloid,AVAILABLE_DESCRIPTIVE,GSE127136 frozen cell-context mapping
+LYN,donor_pseudobulk,1,0.0,DESeq2_FDR=0.9711268721; edgeR_FDR=0.9492204503,TESTED_NO_FORMAL_FDR_SUPPORT,GSE127136 archived donor pseudobulk
+LYN,pooled_severity_context,1,0.0,nominal both=0; both FDR same=0; both FDR reversal=0,NO_CONCLUSIVE_SAME_DIRECTION_SUPPORT,GSE286911 p/FDR test-level re-tabulation
+LYN,published_genetics_QTL,2,0.7999999999999999,historical genetics=2.4; QTL=0.0,AVAILABLE_PRIOR_NOT_NEW_VALIDATION,Frozen Stage6/11C literature review
+LYN,proxy_colocalization_excluded,0,0.0,phenotype unsuitable for IgAN-specific inference,EXCLUDED_NOT_NEGATIVE,GCST90018866 phenotype audit
+TNFSF15,grouped_renal_expression,2,1.6666666666666665,"B=2.0; E=0.5; 2/3 discovery + 1/3 supplemental, group capped at 2",STRONG_FOUR_TEST_SAME_DIRECTION; MATCHING_DIRECTION_FULL_FDR_ADJUSTED_INCONCLUSIVE,Discovery formal FDRs and supplemental GSE93798; GSE116626 zero contribution
+TNFSF15,cell_localization,1,0.5,detection=0.1956521739; cell=Endothelial,AVAILABLE_DESCRIPTIVE,GSE127136 frozen cell-context mapping
+TNFSF15,donor_pseudobulk,1,0.0,DESeq2_FDR=nan; edgeR_FDR=nan,UNTESTED_OR_FDR_UNAVAILABLE,GSE127136 archived donor pseudobulk
+TNFSF15,pooled_severity_context,1,0.0,nominal both=0; both FDR same=0; both FDR reversal=0,NO_CONCLUSIVE_SAME_DIRECTION_SUPPORT,GSE286911 p/FDR test-level re-tabulation
+TNFSF15,published_genetics_QTL,2,1.2666666666666666,historical genetics=2.8; QTL=1.0,AVAILABLE_PRIOR_NOT_NEW_VALIDATION,Frozen Stage6/11C literature review
+TNFSF15,proxy_colocalization_excluded,0,0.0,phenotype unsuitable for IgAN-specific inference,EXCLUDED_NOT_NEGATIVE,GCST90018866 phenotype audit
+ETS1,grouped_renal_expression,2,1.3333333333333335,"B=1.0; E=1.0; 2/3 discovery + 1/3 supplemental, group capped at 2",PARTIAL_ONE_OR_MORE_TESTS; MATCHING_DIRECTION_FDR_ROBUST,Discovery formal FDRs and supplemental GSE93798; GSE116626 zero contribution
+ETS1,cell_localization,1,1.0,detection=0.5691489362; cell=T/NK,AVAILABLE_DESCRIPTIVE,GSE127136 frozen cell-context mapping
+ETS1,donor_pseudobulk,1,0.0,DESeq2_FDR=0.524354481; edgeR_FDR=0.314648809,TESTED_NO_FORMAL_FDR_SUPPORT,GSE127136 archived donor pseudobulk
+ETS1,pooled_severity_context,1,0.0,nominal both=2; both FDR same=0; both FDR reversal=1,ROBUST_SEVERITY_REVERSAL_CONTEXT_ONLY,GSE286911 p/FDR test-level re-tabulation
+ETS1,published_genetics_QTL,2,0.6666666666666666,historical genetics=2.0; QTL=0.0,AVAILABLE_PRIOR_NOT_NEW_VALIDATION,Frozen Stage6/11C literature review
+ETS1,proxy_colocalization_excluded,0,0.0,phenotype unsuitable for IgAN-specific inference,EXCLUDED_NOT_NEGATIVE,GCST90018866 phenotype audit
+CARD9,grouped_renal_expression,2,0.33333333333333337,"B=0.0; E=0.5; 2/3 discovery + 1/3 supplemental, group capped at 2",NO_FORMAL_FDR05; MATCHING_DIRECTION_FULL_FDR_ADJUSTED_INCONCLUSIVE,Discovery formal FDRs and supplemental GSE93798; GSE116626 zero contribution
+CARD9,cell_localization,1,0.5,detection=0.330472103; cell=Myeloid,AVAILABLE_DESCRIPTIVE,GSE127136 frozen cell-context mapping
+CARD9,donor_pseudobulk,1,0.0,DESeq2_FDR=0.9960122374; edgeR_FDR=0.9886300047,TESTED_NO_FORMAL_FDR_SUPPORT,GSE127136 archived donor pseudobulk
+CARD9,pooled_severity_context,1,0.0,nominal both=0; both FDR same=0; both FDR reversal=0,NOT_ROBUSTLY_TESTABLE,GSE286911 p/FDR test-level re-tabulation
+CARD9,published_genetics_QTL,2,2.0,historical genetics=4.0; QTL=2.0,AVAILABLE_PRIOR_NOT_NEW_VALIDATION,Frozen Stage6/11C literature review
+CARD9,proxy_colocalization_excluded,0,0.0,phenotype unsuitable for IgAN-specific inference,EXCLUDED_NOT_NEGATIVE,GCST90018866 phenotype audit

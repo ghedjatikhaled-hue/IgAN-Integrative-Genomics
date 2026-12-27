@@ -1,0 +1,32 @@
+{
+  "primary_weights": {
+    "expression_group_contribution": 2.0,
+    "localization_contribution": 1.0,
+    "pseudobulk_contribution": 1.0,
+    "severity_contribution": 1.0,
+    "genetics_contribution": 2.0
+  },
+  "sum": 7,
+  "N_each": 100000,
+  "weight_seed": 20261226,
+  "joint_seed": 20261227,
+  "multipliers": [
+    0.5,
+    1.5
+  ],
+  "external_discovery_share_primary": 0.6666666666666666,
+  "joint_discovery_share": [
+    0.5,
+    1.0
+  ],
+  "joint_compatible_E": [
+    0,
+    0.5
+  ],
+  "joint_partial_severity": [
+    0,
+    0.5
+  ],
+  "rank_ties": "average rank + fractional top-k; exact historical legacy stable sort for reproduction only",
+  "interpretation": "frequencies across analyst-specified schemes, not probability of causality or statistical confidence intervals"
+}

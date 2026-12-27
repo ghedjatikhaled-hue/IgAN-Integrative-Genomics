@@ -1,0 +1,20 @@
+{
+  "analysis": "Monte Carlo evidence-domain weight sensitivity",
+  "n_weighting_schemes": 100000,
+  "random_seed": 20260808,
+  "weight_multiplier_range": [
+    0.5,
+    1.5
+  ],
+  "baseline_domain_weights": {
+    "bulk": 2,
+    "cell_localization": 1,
+    "single_cell_pseudobulk": 1,
+    "independent_severity_context": 1,
+    "published_genetics_qtl": 2,
+    "secondary_kidney_coloc": 1
+  },
+  "normalization": "Each domain was normalized to its prespecified maximum; sampled weights were renormalized to sum to 8.",
+  "CFH_and_ITGAX_both_top2_pct": 100.0,
+  "interpretation_boundary": "Descriptive robustness analysis; percentages are frequencies across the prespecified weighting schemes, not probabilities of causality."
+}

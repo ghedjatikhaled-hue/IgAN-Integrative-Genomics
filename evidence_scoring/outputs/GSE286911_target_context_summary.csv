@@ -1,0 +1,8 @@
+candidate_gene,both_effects_testable,same_direction_methods,actual_nominal_both,nominal_same_disease_direction,nominal_opposite_disease_direction,actual_both_genomewide_FDR05,both_FDR05_same_disease_direction,both_FDR05_opposite_disease_direction,partial_nominal_with_one_method_FDR05,both_BH_all56,frozen_nominal_both,frozen_label,revised_status,severity_score_evidence,nominal_count_difference_actual_minus_frozen
+CARD9,0,0,0,0,0,0,0,0,0,0,0,NOT_ROBUSTLY_TESTABLE,NOT_ROBUSTLY_TESTABLE,,0
+CFH,4,3,2,2,0,0,0,0,1,0,3,PARTIAL_SUPPORT,PARTIAL_SAME_DIRECTION_SEVERITY,0.5,-1
+ETS1,8,8,2,0,2,1,0,1,0,1,2,ROBUST_SEVERITY_ASSOCIATED_REVERSAL,ROBUST_SEVERITY_REVERSAL_CONTEXT_ONLY,0.0,0
+ITGAX,0,0,0,0,0,0,0,0,0,0,0,NOT_ROBUSTLY_TESTABLE,NOT_ROBUSTLY_TESTABLE,,0
+LYN,7,6,0,0,0,0,0,0,0,0,0,INCONCLUSIVE_MIXED,NO_CONCLUSIVE_SAME_DIRECTION_SUPPORT,0.0,0
+TNFRSF25,3,2,0,0,0,0,0,0,0,0,0,INCONCLUSIVE_DIRECTIONALLY_INCONSISTENT,NO_CONCLUSIVE_SAME_DIRECTION_SUPPORT,0.0,0
+TNFSF15,3,3,0,0,0,0,0,0,0,0,0,INCONCLUSIVE_CELL_CONTEXT_DEPENDENT,NO_CONCLUSIVE_SAME_DIRECTION_SUPPORT,0.0,0

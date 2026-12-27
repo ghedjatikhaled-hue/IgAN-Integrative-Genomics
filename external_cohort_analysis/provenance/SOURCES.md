@@ -1,0 +1,12 @@
+# Public input and source register
+- GSE116626: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116626
+- GSE116626 normalized matrix: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116626/matrix/GSE116626_series_matrix.txt.gz
+- GSE116626 non-normalized raw signal and detection P values: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116626/suppl/GSE116626_non_normalized.txt.gz
+- GPL14951 Illumina HumanHT-12 WG-DASL V4.0 R2 platform: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14951
+- Exact full platform SOFT retrieval: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14951&targ=self&form=text&view=full ; extracted only records between platform table begin/end and gzip-compressed. No all-platform sample-family download included.
+- Cox et al., Scientific Reports 10:15164 (2020), DOI https://doi.org/10.1038/s41598-020-72026-2. Clinical design; Bari, Chieti and Verona, Italy; published ITGAX chronic-lesion finding; other GN composition (MN 11, MCD 9, FSGS 2). Healthy clinical comparator and array processing recorded in GEO.
+- GSE93798: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93798
+- GSE93798 series matrix: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE93nnn/GSE93798/matrix/GSE93798_series_matrix.txt.gz
+- GPL22945 Brainarray v19 platform: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL22945&targ=self&form=text&view=full
+- Liu et al., J Am Soc Nephrol 28:2961-2972 (2017), DOI https://doi.org/10.1681/ASN.2016101103. Original microarray analysis n=19 IgAN and 22 controls, living-donor transplant controls after reperfusion, Gothenburg Sweden. Deposited matrix includes 20 IgAN and 22 controls, submitter RMA/ComBat. Exact original excluded case not established.
+- Discovery cohorts GSE141295 and GSE175759: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141295 and https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175759. discovery audit provenance and frozen lists retained. Geographic cohort distinction supports external-cohort inference; no individual-level person crosswalk.

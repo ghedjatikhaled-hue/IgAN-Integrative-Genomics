@@ -1,0 +1,2 @@
+"analysis","kind","case","reference","n_case","n_reference","genes_input","genes_DESeq2","genes_edgeR","DESeq2_FDR05","DESeq2_strong_FDR05","edgeR_FDR05","edgeR_strong_FDR05","both_FDR05_same_direction","spearman_logFC"
+"GSE210098_Progressor_vs_Non_progressor","bulk","Progressor","Non-progressor",8,9,21493,20887,16590,95,88,0,0,0,0.989046535364145
